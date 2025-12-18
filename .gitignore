@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# Data
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
