@@ -1,16 +1,25 @@
+# -----------------------------
 # Python
+# -----------------------------
 __pycache__/
 *.pyc
 .env
 .venv/
+.ipynb_checkpoints/
 
-# Spark
+# -----------------------------
+# Spark / Delta
+# -----------------------------
 spark-warehouse/
 metastore_db/
 
-# Data
-data/raw/
-data/processed/
+# -----------------------------
+# DATA (NEVER COMMIT DATA)
+# -----------------------------
+data/
+data/**
 
+# -----------------------------
 # OS
+# -----------------------------
 .DS_Store
