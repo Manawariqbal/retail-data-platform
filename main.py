@@ -10,6 +10,7 @@ Responsibilities:
 from src.utils.spark_session import get_spark
 from src.ingestion.bronze_sales_ingest import ingest_bronze_sales
 from src.transformations.silver_sales_transform import build_silver_sales
+from src.transformations.gold_sales_metrics import build_gold_sales_metrics
 
 
 def main():
@@ -37,6 +38,10 @@ def main():
 
     # Show sample output for validation
     silver_df.show(5)
+    print("Starting Gold layer metrics...")
+    build_gold_sales_metrics(spark)
+    print("Gold layer completed.")
+
 
 
 if __name__ == "__main__":
